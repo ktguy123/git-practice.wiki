@@ -3,6 +3,7 @@ Welcome to the git-practice wiki!
 # git command
 ## git clone
 `git clone [url]`  
+`git clone -b ブランチ名 https://リポジトリのアドレス`  
 
 ## git branch
 `git branch [branch_name]`  
