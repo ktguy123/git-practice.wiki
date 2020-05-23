@@ -28,3 +28,6 @@ Welcome to the git-practice wiki!
 
 ## git rename remote url
 `git remote set-url origin https://github.com/suntorybikkle/otter.git`  
+
+## file rename
+`git mv Filename NewFilename`
